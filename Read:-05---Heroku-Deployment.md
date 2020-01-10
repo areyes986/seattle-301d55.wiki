@@ -1,0 +1,2 @@
+## Heroku 
+It is used to web servers using **Node.js.** Node.js helps us make a simple server and networking applications that is written in JavaScript. Heroku helps turn your local server into the world wide server!
