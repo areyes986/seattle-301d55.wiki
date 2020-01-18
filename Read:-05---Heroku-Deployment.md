@@ -11,3 +11,13 @@ It is used to web servers using **Node.js.** Node.js helps us make a simple serv
 1. Enter `heroku create` into your terminal
 2. Now you can push it. `git push heroku master`
 3. Now you can open your deployed app by entering `heroku open`
+
+**Building your server**  
+First you should create a js file and enter in the correct packages in which we use the express package right now for our projects. In your file after `'use strict';` you enter `var express = require("express");` Then you create a quick function to make sure that the server is up and running. In the reading the example looks like this:  
+`http.createServer(function(request, response) {  
+  response.writeHead(200, {"Content-Type": "text/plain"});  
+  response.write("It's alive!");  
+  response.end();  
+}).listen(3000);`  
+
+Now when you open up your web browser, just enter http://localhost:3000/ and if you see the "It's alive" or whatever you entered in as a string, you are connected!
